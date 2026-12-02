@@ -1,1 +1,1 @@
-# Quiz-race
+# quiz-race
